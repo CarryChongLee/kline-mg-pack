@@ -2,6 +2,10 @@
 
 给外部 AI（元宝 / 其他代码助手 / 人）复刻「射击之星 60s MG 片」用。解压后 `npm i` 即可跑，不依赖原 monorepo 的任何目录。
 
+- 仓库（public，只读免凭据）：<https://github.com/CarryChongLee/kline-mg-pack>
+- 克隆：`git clone https://github.com/CarryChongLee/kline-mg-pack.git`
+- 或下载 zip：<https://github.com/CarryChongLee/kline-mg-pack/archive/refs/heads/main.zip>
+
 ## 目录
 
 ```
