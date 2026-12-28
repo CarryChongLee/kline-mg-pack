@@ -1,0 +1,28 @@
+{
+  "name": "kline-mg-pack",
+  "version": "1.0.0",
+  "description": "EP.03 射击之星 60s MG 正片 · 自包含 Remotion 工程包（Three.js 粒子 + Canvas 2D 大数字 + 实测 onset 卡点）",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.180.0",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ShootingStarMG60s out/silent.mp4 --concurrency=3",
+    "cover": "remotion still src/index.ts ShootingStarCover out/shooting_star_cover.png --frame=0",
+    "typecheck": "tsc --noEmit",
+    "onsets": "python scripts/detect_onsets.py assets/bgm.mp3"
+  }
+}
